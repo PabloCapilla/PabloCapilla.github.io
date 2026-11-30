@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 80" role="img" aria-labelledby="title desc">
+  <title id="title">TRACE Research Group symbol</title>
+  <desc id="desc">An ochre tracking line between two moss-green landscape contours, transitioning from curves to an angular field pattern.</desc>
+  <g fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#4e624b" d="M10 30C20 13 34 11 46 26L54 34H76V16M10 64C20 47 34 45 46 60L54 68H76V50"/>
+    <path stroke="#b7733e" d="M10 47C20 30 34 28 46 43L54 51H76V33"/>
+    <circle cx="76" cy="33" r="3.5" fill="#b7733e" stroke="none"/>
+  </g>
+</svg>

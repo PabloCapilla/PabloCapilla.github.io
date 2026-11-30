@@ -4,10 +4,10 @@ title: "The team"
 layout: single
 author_profile: false
 classes: editorial-page people-page
-excerpt: "Students and collaborators working across behavioural ecology, migration and environmental change."
+excerpt: "Meet the TRACE Research Group: researchers, students and collaborators working across behavioural ecology, migration and environmental change."
 ---
 
-<p class="page-intro">We have recently moved to Rey Juan Carlos University (Madrid, Spain) and are actively looking for students and fellows interested in working with us. Scroll to the bottom of the page and get in touch if our work and research systems are of your interest.</p>
+<p class="page-intro">TRACE Research Group is led by <a href="/bio/">Pablo Capilla-Lasheras</a> at the Global Change Research Institute, Rey Juan Carlos University (Madrid, Spain). We are actively looking for students and fellows interested in working with us. Scroll to the bottom of the page and get in touch if our work and research systems are of your interest.</p>
 
 <div class="people-intro">
   <p>Our work draws on movement ecology, field experiments, ecological genomics, acoustic monitoring, physiology, stable-isotope ecology and many other methods. We value collaborative, open, fair and supportive science, and welcome people with different personal and academic backgrounds. Everyone in the group is committed to following our <a href="/manifesto/">Diversity and Inclusion Manifesto</a>.</p>

@@ -1,8 +1,9 @@
 ---
 layout: landing
 permalink: /
-title: "Pablo Capilla-Lasheras"
-excerpt: "Behavioural ecology, migration and evolution in human-altered environments."
+title: "TRACE — Pablo Capilla-Lasheras Research Group"
+seo_title: "TRACE — Pablo Capilla-Lasheras Research Group"
+excerpt: "Our research focuses on animals living in human-altered habitats. We investigate how they respond to environmental change, and how behaviour shapes their ecology and evolution. Led by Pablo Capilla-Lasheras at Rey Juan Carlos University, Madrid."
 classes: home-landing
 author_profile: false
 ---
@@ -35,10 +36,10 @@ author_profile: false
   </div>
   <div class="landing-hero__shade"></div>
   <div class="landing-hero__content">
-    <p class="eyebrow"></p>
-    <h1 id="landing-title">Behaviour, Ecology & Evolution in a human-altered world</h1>
-    <p class="landing-hero__statement">We study animals in human-altered environments, integrating across disciplines, from behaviour and physiology to ecology and evolution.</p>
-    <p class="landing-hero__role">Global Change Research Institute - Rey Juan Carlos University (Madrid, Spain)</p>
+    <h1 id="landing-title">TRACE</h1>
+    <p class="landing-hero__tagline">Behaviour, ecology &amp; evolution in a human-altered world</p>
+    <p class="landing-hero__statement">Our research focuses on animals living in human-altered habitats. We investigate how they respond to environmental change, and how behaviour shapes their ecology and evolution.</p>
+    <p class="landing-hero__role"><span>Led by <a href="/bio/">Pablo Capilla-Lasheras</a></span><span>Global Change Research Institute · Rey Juan Carlos University, Madrid</span></p>
     <a class="text-arrow text-arrow--light" href="/research/">Explore the research <span aria-hidden="true">→</span></a>
   </div>
   <p class="landing-hero__credit" data-carousel-credit>Photo: Daniel Leopoldsberger</p>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 80" color="#1d211c" role="img" aria-labelledby="title desc">
+  <title id="title">TRACE Research Group — open-trail symbol, monochrome</title>
+  <desc id="desc">Three open, flowing curves suggest movement through a landscape. A tracking point marks the central trail.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round">
+    <path d="M9 43C20 18 31 16 44 27S66 43 78 13M19 69C31 49 42 48 53 55S72 65 80 45M10 57C24 32 34 31 47 41S68 55 79 28"/>
+    <circle cx="79" cy="28" r="3.5" fill="currentColor" stroke="none"/>
+  </g>
+</svg>

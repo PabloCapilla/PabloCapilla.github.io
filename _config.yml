@@ -14,11 +14,11 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 locale: en-GB
-title: "Pablo Capilla-Lasheras"
-masthead_title: "Pablo Capilla-Lasheras research group"
+title: "TRACE Research Group"
+masthead_title: "TRACE Research Group"
 subtitle:
 email: pacapilla@gmail.com
-description: "Behavioural ecology, migration and evolution in human-altered environments."
+description: "TRACE Research Group, led by Pablo Capilla-Lasheras at Rey Juan Carlos University, focuses on animals living in human-altered habitats, investigating how they respond to environmental change and how behaviour shapes their ecology and evolution."
 url: "https://pablocl.com"
 baseurl: ""
 twitter_username: p_capi
@@ -89,9 +89,9 @@ footer:
     - label: "Bluesky"
       icon: "fas fa-fw fa-link"
       url: "https://bsky.app/profile/pcapi.bsky.social"
-    - label: "GitHub"
+    - label: "TRACE · Code & Data"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/PabloCapilla"
+      url: "https://github.com/trace-ecoevo"
     - label: "E-mail"
       icon: "fas fa-fw fa-envelope-square"
       url: "mailto: pacapilla@gmail.com"

@@ -216,8 +216,7 @@ button:focus-visible {
 /* Landing */
 .home-landing {
   display: flex;
-  height: 100svh;
-  overflow: hidden;
+  min-height: 100svh;
   flex-direction: column;
 }
 
@@ -226,8 +225,9 @@ button:focus-visible {
 }
 
 .home-landing .initial-content {
+  display: flex;
   min-height: 0;
-  flex: 1 1 auto;
+  flex: 1 0 auto;
 }
 
 .home-landing .page__footer {
@@ -235,12 +235,14 @@ button:focus-visible {
 }
 
 .home-landing .landing-hero {
-  height: 100%;
+  flex: 1;
   min-height: 0;
 }
 
 .landing {
-  height: 100%;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
   max-width: none !important;
   padding: 0;
 }
@@ -312,30 +314,44 @@ button:focus-visible {
   z-index: 1;
   width: min(100%, var(--wide));
   margin: 0 auto;
-  padding: clamp(4rem, 12vh, 8rem) 1.5rem;
+  padding: clamp(2.5rem, 8vh, 6rem) 1.5rem;
 }
 
 .landing-hero h1 {
-  max-width: 780px;
-  margin: 0 0 1.5rem;
+  margin: 0 0 1rem;
   color: #fff;
-  font-size: clamp(3rem, 6.5vw, 6rem);
+  font-size: clamp(4rem, 9vw, 8rem);
   line-height: 0.94;
   letter-spacing: -0.055em;
 }
 
-.landing-hero__statement {
+.landing-hero__tagline {
   max-width: 650px;
-  margin-bottom: 0.7rem;
+  margin: 0 0 1.25rem;
   font-family: var(--serif);
-  font-size: clamp(1.25rem, 2.4vw, 1.8rem);
-  line-height: 1.4;
+  font-size: clamp(1.6rem, 3vw, 2.5rem);
+  line-height: 1.15;
+}
+
+.landing-hero__statement {
+  max-width: 570px;
+  margin: 0 0 1.5rem;
+  font-size: clamp(1rem, 1.5vw, 1.1rem);
+  line-height: 1.55;
 }
 
 .landing-hero__role {
   margin: 0 0 2rem;
-  color: rgba(255, 255, 255, 0.75);
+  color: rgba(255, 255, 255, 0.85);
   font-size: 0.9rem;
+}
+
+.landing-hero__role span {
+  display: block;
+}
+
+.landing-hero__role a {
+  color: inherit;
 }
 
 .landing-hero__credit {
@@ -946,7 +962,7 @@ button:focus-visible {
   }
 
   .landing-hero h1 {
-    font-size: clamp(2.5rem, 12vw, 3.8rem);
+    font-size: clamp(4rem, 18vw, 6rem);
   }
 
   .editorial-page .page__inner-wrap > header {

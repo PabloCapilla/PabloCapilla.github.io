@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 128" color="#1d211c" role="img" aria-labelledby="title desc">
+  <title id="title">TRACE Research Group — bird and habitat symbol, monochrome</title>
+  <desc id="desc">A bird perches at the meeting of a leafy branch and a cable supported by a utility pole.</desc>
+  <defs>
+    <mask id="bird-detail-v3-mono" maskUnits="userSpaceOnUse" x="0" y="0" width="144" height="128">
+      <rect width="144" height="128" fill="white"/>
+      <circle cx="89" cy="27" r="1.25" fill="black"/>
+      <path d="M61 53Q71 43 81 42" fill="none" stroke="black" stroke-width="2.2" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M73 78Q98 86 126 74M126 74V112M118 74H134" stroke-width="2.8"/>
+    <path d="M12 112C21 97 27 80 49 78C58 78 64 79 73 78M28 89Q24 80 25 70" stroke-width="3.6"/>
+    <path d="M67 64L65 78M76 63L73 78" stroke-width="2.2"/>
+  </g>
+  <g fill="currentColor">
+    <path d="M25 78C16 77 13 69 15 63C23 63 29 69 25 78Z"/>
+    <path d="M96 30L106 34L95 37C95 49 87 59 77 63C69 66 64 64 59 62L32 78L43 60C52 56 57 47 63 39C67 34 72 31 78 31C77 23 82 17 88 18C94 18 98 24 96 30Z" mask="url(#bird-detail-v3-mono)"/>
+  </g>
+</svg>

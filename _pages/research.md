@@ -4,10 +4,10 @@ title: "Behaviour, ecology and evolution in a human-altered world"
 layout: single
 author_profile: false
 classes: editorial-page research-page
-excerpt: "Research into how human-induced environmental change reshapes animal lives."
+excerpt: "TRACE — Tracking Responses and Adaptation to Changing Environments — studies animal responses and adaptation, with a particular focus on habitats transformed by human activity."
 ---
 
-<p class="page-intro">Human activity is rapidly transforming the environments in which animals live. Our research asks how animals respond to these changes, which mechanisms drive their responses, and what the ecological and evolutionary consequences are. We also investigate why individuals and populations differ in their responses and what those differences mean for ecology and evolution. This is a snapshot of what we do.</p>
+<p class="page-intro">TRACE — Tracking Responses and Adaptation to Changing Environments — studies animal responses and adaptation, with a particular focus on habitats transformed by human activity. We ask which mechanisms drive these responses and what the ecological and evolutionary consequences are. We also investigate why individuals and populations differ in their responses and what those differences mean for ecology and evolution. This is a snapshot of what we do.</p>
 
 <section class="research-theme research-theme--split research-theme--reverse">
   <div>
